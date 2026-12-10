@@ -20,7 +20,7 @@ test('Product sort and print lowest/highest price with names', async ({ page }) 
 
   const prices = await priceElements.allInnerTexts();
   const names = await nameElements.allInnerTexts();
-
+ console.log(prices);
   expect(prices.length).toBe(names.length); // Assert that prices and names count are equal
 
   console.log('Printing Product Names along with their Prices.......');

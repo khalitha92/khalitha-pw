@@ -1,2 +1,2 @@
-let browserName = "chromium";
+let browserName = "firefox";
 console.log(browserName);
